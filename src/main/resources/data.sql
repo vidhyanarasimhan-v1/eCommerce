@@ -1,0 +1,3 @@
+insert into product(product_id,product_name,product_desc,category,quantity,product_price) values(1,'name1','desc1','category1',1,400);
+insert into product(product_id,product_name,product_desc,category,quantity,product_price) values(2,'name2','desc2','category2',2,500);
+insert into product(product_id,product_name,product_desc,category,quantity,product_price) values(3,'name3','desc3','category3',3,1200);
